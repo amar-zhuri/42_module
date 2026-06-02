@@ -7,4 +7,3 @@ print("Now show that not all functions can be reached")
 print("This will raise an exception!")
 print(f"Testing the hidden create_earth:  {alchemy.create_earth()}")
 
-e ki perfundu veq ja qet claude it edhe vazhdon te tjetra
